@@ -1,4 +1,4 @@
 | Enviroment | Cliente | Version |
 |------------|---------|---------|
-| Produccion |  Live   |   2.0   |
-| Testing    | Interno |   2.0   |
+| Produccion |  Live   |   4.0   |
+| Testing    | Interno |   4.0   |
